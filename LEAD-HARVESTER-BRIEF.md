@@ -25,7 +25,7 @@ Our outreach engine lives at `d:\bookstore-outreach\`. This harvester is a **sep
   created in Google Cloud with Sheets + Drive APIs enabled, and already shared as **Editor** on
   the Sheet). Copy it into the new project's `secrets/` or point `GOOGLE_APPLICATION_CREDENTIALS`
   at the existing path. **Do not print or commit it.**
-- **Same Spreadsheet:** `SHEET_ID = 17LHPugWQoCQlkoOh22zWP3MopdXT-tlvmNjQhuC2gQI`,
+- **Same Spreadsheet:** `SHEET_ID = <ask Awais for the SHEET_ID>`,
   tab **`Spreadsheet Setup for Sales Tracking`** (header row is row 1).
 - Stack: **Node.js (ESM)** + the **modular Google packages** `@googleapis/sheets` (NOT the
   `googleapis` mega-package — it takes ~24s to import). Intelligence (finding businesses + emails)
