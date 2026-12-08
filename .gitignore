@@ -1,0 +1,16 @@
+# secrets & local config
+.env
+secrets/
+*.pem
+*.key
+
+# generated work
+outbox/
+
+# node
+node_modules/
+npm-debug.log*
+
+# os / editor
+.DS_Store
+Thumbs.db
